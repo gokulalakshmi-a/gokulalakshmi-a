@@ -1,22 +1,32 @@
-# Hi 👋 I'm Gokulalakshmi
+# Hi 👋, I'm Gokula Lakshmi A
 
-🎓 3rd Year Computer Science Engineering Student  
-💻 Aspiring Software Engineer  
-📍 Chennai, India
+### 💻 Aspiring Software Engineer | Full Stack Developer | Problem Solver
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full+Stack+Development+Enthusiast;Java+%7C+Problem+Solving;Building+Solutions+for+Real-World+Problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Engineering+Student;Full+Stack+Development+Enthusiast;Java+%7C+Problem+Solving;Building+Solutions+for+Real-World+Problems)" alt="Typing SVG" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=gokulalakshmi-a&label=Profile%20Views&color=blue&style=flat-square](https://komarev.com/ghpvc/?username=gokulalakshmi-a\&label=Profile%20Views\&color=blue\&style=flat-square)" alt="Profile Views" />
+&#x20; \<img src="[https://img.shields.io/github/followers/gokulalakshmi-a?label=Followers&style=flat-square](https://img.shields.io/github/followers/gokulalakshmi-a?label=Followers\&style=flat-square)" alt="GitHub Followers" />
+\</p>
+
+📍 Chennai, India | 🎓 B.E. Computer Science and Engineering (2024–2028)
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science Engineering student interested in software development, problem solving and building useful applications.
+I'm a Computer Science Engineering student passionate about software development, problem-solving, and building applications that solve real-world problems.
 
-- 🎓 Currently pursuing Computer Science Engineering
-- 🧩 Practicing Data Structures & Algorithms
-- ☕ Improving my Java problem-solving skills
-- 🌐 Interested in Full Stack Development
-- ☁️ Exploring AWS and Cloud Technologies
-- 🚀 Building projects to solve real-world problems
-- 💼 Preparing for Software Engineering Internships
+- 🎓 Pursuing B.E. Computer Science and Engineering.
+- 📊 Maintaining a CGPA of 9.38/10.
+- 🧩 Practicing Data Structures and Algorithms.
+- ☕ Improving my Java programming and problem-solving skills.
+- 🌐 Exploring Full Stack Development.
+- ☁️ Learning AWS and Cloud Technologies.
+- 🚀 Building practical projects and exploring new technologies.
+- 💼 Preparing for Software Engineering opportunities.
 
 ---
 
@@ -24,145 +34,202 @@ I'm a Computer Science Engineering student interested in software development, p
 
 ### 💻 Programming Languages
 
-![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,js](https://skillicons.dev/icons?i=java,python,c,cpp,js)" />
+\</p>
 
-### 🌐 Web Development
+### 🌐 Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,flask,spring](https://skillicons.dev/icons?i=nodejs,express,flask,spring)" />
+\</p>
 
 ### 🗄️ Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-blue?style=for-the-badge&logo=sqlite&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,sqlite)" />
+\</p>
 
-### ☁️ Cloud & Tools
+### ☁️ Cloud & Developer Tools
 
-![AWS](https://img.shields.io/badge/AWS-orange?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,git,github,vscode](https://skillicons.dev/icons?i=aws,git,github,vscode)" />
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🩸 Blood Donation Management
+### 🌾 [FarmLinker – Agriculture Marketplace](https://github.com/gokulalakshmi-a/FarmLinker)
 
-A web application designed to manage blood donation-related activities and information.
+A full-stack agriculture marketplace that connects farmers directly with buyers, helping simplify crop discovery and transactions.
 
-**Technologies:** Django, Python, SQLite
+- Farmer and buyer dashboards.
+- Crop listings and offer management.
+- Location-based discovery.
+- Intelligent farmer-buyer matching.
+- Multilingual support.
 
-🔗 [View Project](https://github.com/gokulalakshmi-a/blood-donation-management)
-
----
-
-### 🤖 Study Chatbot
-
-An AI-powered chatbot designed to assist students with their learning and study-related queries.
-
-**Technologies:** Python, Flask, OpenRouter API
-
-🔗 [View Project](https://github.com/gokulalakshmi-a/study-chatbot)
+**Technologies:** React, Node.js, Express.js, MongoDB
 
 ---
 
-### 🎓 SchemeSnap – Scholarship Portal
+### 🤖 [AI Study Chatbot](https://github.com/gokulalakshmi-a/study-chatbot)
+
+An AI-powered study assistant that allows students to interact with an AI service through a simple web interface.
+
+- Interactive chatbot interface.
+- AI-generated responses.
+- Flask backend integration.
+- OpenRouter API connectivity.
+
+**Technologies:** Python, Flask, OpenRouter API, HTML, CSS, JavaScript
+
+---
+
+### 🩸 [Blood Donation Management System](https://github.com/gokulalakshmi-a/blood-donation-management)
+
+A web application designed to manage blood donation records, track blood availability, and handle blood requests.
+
+- Donation record management.
+- Blood request handling.
+- Blood group and quantity tracking.
+- Blood allocation functionality.
+
+**Technologies:** Node.js, Express.js, MongoDB, HTML, CSS, JavaScript
+
+---
+
+### 🎓 [SchemeSnap – Scholarship Portal](https://github.com/gokulalakshmi-a/SchemeSnap)
 
 A scholarship discovery platform designed to help students find relevant scholarship opportunities.
 
 **Technologies:** React, AWS, DynamoDB
 
-🔗 [View Project](https://github.com/gokulalakshmi-a/SchemeSnap)
-
 ---
 
-### 🎨 Design Diaries – Freelancing Website
+### 🎨 [Design Diaries – Freelancing Website](https://github.com/gokulalakshmi-a/Design-Diaries)
 
-A professional freelancing portfolio website showcasing digital design and web development services.
+A freelancing website showcasing creative digital design and web development services.
 
 **Services:** Digital Visiting Cards, Menu Cards, Posters, Static Websites
 
 **Technologies:** HTML, CSS, JavaScript
 
-🔗 [View Project](https://github.com/gokulalakshmi-a/Design-Diaries)
+---
+
+### ✨ [FABLE & ONCE – Design Agency Website](https://github.com/gokulalakshmi-a/fable-and-once)
+
+A modern and responsive design agency homepage developed as part of a Next.js Developer Internship Task.
+
+- Responsive user interface.
+- Interactive services carousel.
+- Portfolio showcase.
+- Dark and light themes.
+- Contact form.
+
+**Technologies:** Next.js, React, TypeScript, CSS
+
+---
+
+### 🌐 [Personal Portfolio](https://github.com/gokulalakshmi-a/Gokulalakshmi_Portfolio)
+
+My personal portfolio website showcasing my technical skills, projects, education, certifications, and experience.
+
+**Technologies:** HTML, CSS, JavaScript
 
 ---
 
 ## 📚 Currently Learning
 
 ```text
-Java
- └── Data Structures & Algorithms
-      ├── Arrays
-      ├── Strings
-      ├── Hashing
-      ├── Sliding Window
-      ├── Stack & Queue
-      └── Problem Solving
+Java & Data Structures
+├── Arrays and Strings
+├── Hashing
+├── Sliding Window
+├── Stack and Queue
+└── Problem Solving
 
 Full Stack Development
- ├── React
- ├── Node.js
- ├── MongoDB
- └── REST APIs
+├── React
+├── Node.js and Express.js
+├── MongoDB
+├── REST APIs
+└── Spring Boot
 
-Cloud
- └── AWS
+Cloud Technologies
+└── AWS
 ```
 
 ---
 
 ## 🏆 Certifications & Achievements
 
-- 🏅 NPTEL – Internet of Things — 86%
+- 🏅 NPTEL – Internet of Things (86%)
+- ☁️ AWS Cloud Quest – Cloud Practitioner
+- 🤖 AWS Cloud Quest – Generative AI Practitioner
 - 🏅 Deloitte – Data Analytics Virtual Experience Program
-- 🏆 AWS Ascend Hackathon
+- ☁️ Google Cloud – Introduction to Generative AI
+- 🏆 AI Ascend – Kyndryl & AWS
 
 ---
 
 ## 💼 Internships & Training
 
-- 💼 Digital Marketing Intern – Weboin
-- 💻 Web Development Implant Training – MR CodersHub
+- **Weboin** – Digital Marketing Internship.
+- **MR CodersHub** – Web Development Implant Training.
+- **FABLE & ONCE** – Next.js Developer Internship Task.
 
 ---
 
 ## 🎯 Current Goals
 
-- 🧩 Strengthen Data Structures & Algorithms
-- 💻 Build production-quality projects
-- ☁️ Improve Cloud & AWS skills
-- 🚀 Prepare for Software Engineering Internships
-- 📈 Improve problem-solving and coding skills
+- Strengthen Java and Data Structures & Algorithms.
+- Develop scalable full-stack applications.
+- Improve backend and REST API development skills.
+- Gain practical experience with AWS.
+- Participate in hackathons and technical challenges.
+- Secure Software Engineering Internship opportunities.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gokulalakshmi-a&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gokulalakshmi-a&layout=compact&theme=tokyonight)
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=gokulalakshmi-a&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gokulalakshmi-a\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gokulalakshmi-a&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gokulalakshmi-a\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
 
 ---
 
-## 🔥 GitHub Streak
+## 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=gokulalakshmi-a&theme=tokyonight)
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=gokulalakshmi-a&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gokulalakshmi-a\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+---
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/gokulalakshmi-a/gokulalakshmi-a/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/gokulalakshmi-a/gokulalakshmi-a/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" />
+\</p>
+
+*Contribution animation requires a GitHub Actions workflow to be configured.*
 
 ---
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/gokulalakshmi-a)
+\<p align="center">   \<a href="[https://github.com/gokulalakshmi-a](https://github.com/gokulalakshmi-a)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/gokulalakshmi-a-04o2006/](https://www.linkedin.com/in/gokulalakshmi-a-04o2006/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gokulalakshmi-a-04o2006)
+\<p align="center">   💡 Curious to learn. Passionate to build. Always improving. \</p>
 
----
-
-⭐ Thanks for visiting my profile!
+\<p align="center">   ⭐ Thanks for visiting my GitHub profile! \</p>
