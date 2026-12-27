@@ -2,14 +2,14 @@
 
 ### 💻 Aspiring Software Engineer | Full Stack Developer | Problem Solver
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full+Stack+Development+Enthusiast;Java+%7C+Problem+Solving;Building+Solutions+for+Real-World+Problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Engineering+Student;Full+Stack+Development+Enthusiast;Java+%7C+Problem+Solving;Building+Solutions+for+Real-World+Problems)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full+Stack+Development+Enthusiast;Java+%7C+Problem+Solving;Building+Solutions+for+Real-World+Problems" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=gokulalakshmi-a&label=Profile%20Views&color=blue&style=flat-square](https://komarev.com/ghpvc/?username=gokulalakshmi-a\&label=Profile%20Views\&color=blue\&style=flat-square)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/gokulalakshmi-a?label=Followers&style=flat-square](https://img.shields.io/github/followers/gokulalakshmi-a?label=Followers\&style=flat-square)" alt="GitHub Followers" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gokulalakshmi-a&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/gokulalakshmi-a?label=Followers&style=flat-square" alt="GitHub Followers" />
+</p>
 
 📍 Chennai, India | 🎓 B.E. Computer Science and Engineering (2024–2028)
 
@@ -34,33 +34,33 @@ I'm a Computer Science Engineering student passionate about software development
 
 ### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,js](https://skillicons.dev/icons?i=java,python,c,cpp,js)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js" alt="Programming Languages" />
+</p>
 
 ### 🌐 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Frontend Technologies" />
+</p>
 
 ### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,flask,spring](https://skillicons.dev/icons?i=nodejs,express,flask,spring)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,spring" alt="Backend Technologies" />
+</p>
 
 ### 🗄️ Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,sqlite)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" alt="Databases" />
+</p>
 
 ### ☁️ Cloud & Developer Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,git,github,vscode](https://skillicons.dev/icons?i=aws,git,github,vscode)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode" alt="Cloud and Developer Tools" />
+</p>
 
 ---
 
@@ -201,35 +201,48 @@ Cloud Technologies
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=gokulalakshmi-a&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gokulalakshmi-a\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gokulalakshmi-a&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gokulalakshmi-a\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gokulalakshmi-a&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulalakshmi-a&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=gokulalakshmi-a&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gokulalakshmi-a\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gokulalakshmi-a&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 🐍 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/gokulalakshmi-a/gokulalakshmi-a/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/gokulalakshmi-a/gokulalakshmi-a/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" />
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gokulalakshmi-a/gokulalakshmi-a/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
 
-*Contribution animation requires a GitHub Actions workflow to be configured.*
+<p align="center">
+  <i>Contribution animation requires a GitHub Actions workflow.</i>
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/gokulalakshmi-a](https://github.com/gokulalakshmi-a)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/gokulalakshmi-a-04o2006/](https://www.linkedin.com/in/gokulalakshmi-a-04o2006/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/gokulalakshmi-a">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/gokulalakshmi-a-04o2006/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-\<p align="center">   💡 Curious to learn. Passionate to build. Always improving. \</p>
+<p align="center">
+  💡 Curious to learn. Passionate to build. Always improving.
+</p>
 
-\<p align="center">   ⭐ Thanks for visiting my GitHub profile! \</p>
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
